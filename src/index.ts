@@ -1,9 +1,9 @@
 /**
- * @quota/react - Embeddable React components for usage displays
+ * @usequota/react - Embeddable React components for usage displays
  *
  * @example
  * ```tsx
- * import { QuotaProvider, UsageMeter, UsageHistory } from '@quota/react';
+ * import { QuotaProvider, UsageMeter, UsageHistory } from '@usequota/react';
  *
  * function App() {
  *   return (
@@ -26,16 +26,16 @@
  */
 
 // Provider
-export { QuotaProvider, useQuotaContext } from './provider';
+export { QuotaProvider, useQuotaContext } from "./provider";
 
 // Components
-export { UsageMeter } from './components/UsageMeter';
-export { UsageHistory } from './components/UsageHistory';
+export { UsageMeter } from "./components/UsageMeter";
+export { UsageHistory } from "./components/UsageHistory";
 
 // Hooks
-export { useQuota } from './hooks/useQuota';
-export { useUsage } from './hooks/useUsage';
-export { useHistory } from './hooks/useHistory';
+export { useQuota } from "./hooks/useQuota";
+export { useUsage } from "./hooks/useUsage";
+export { useHistory } from "./hooks/useHistory";
 
 // Types
 export type {
@@ -48,4 +48,4 @@ export type {
   UsageHistoryProps,
   UsageRecord,
   UseHistoryResult,
-} from './types';
+} from "./types";

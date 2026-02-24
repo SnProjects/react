@@ -1,8 +1,8 @@
 import * as react_jsx_runtime from 'react/jsx-runtime';
-import { Quota } from '@quota/sdk';
+import { Quota } from '@usequota/sdk';
 
 /**
- * @quota/react Types
+ * @usequota/react Types
  */
 interface QuotaProviderProps {
     /** API key for authentication */
@@ -64,7 +64,7 @@ interface UsageMeterProps {
     /** Custom label */
     label?: string;
     /** Size variant */
-    size?: 'sm' | 'md' | 'lg';
+    size?: "sm" | "md" | "lg";
     /** Custom class name */
     className?: string;
 }
@@ -72,13 +72,13 @@ interface UsageHistoryProps {
     /** Customer ID */
     customerId: string;
     /** Time period to show */
-    period?: 'current_month' | 'last_30_days' | 'last_7_days';
+    period?: "current_month" | "last_30_days" | "last_7_days";
     /** Feature to filter by */
     feature?: string;
     /** Theme */
-    theme?: 'light' | 'dark' | 'auto';
+    theme?: "light" | "dark" | "auto";
     /** Show as chart or table */
-    view?: 'chart' | 'table';
+    view?: "chart" | "table";
     /** Custom class name */
     className?: string;
 }
@@ -112,7 +112,7 @@ interface UseHistoryResult {
  *
  * @example
  * ```tsx
- * import { QuotaProvider } from '@quota/react';
+ * import { QuotaProvider } from '@usequota/react';
  *
  * function App() {
  *   return (
@@ -123,7 +123,7 @@ interface UseHistoryResult {
  * }
  * ```
  */
-declare function QuotaProvider({ apiKey, baseUrl, children }: QuotaProviderProps): react_jsx_runtime.JSX.Element;
+declare function QuotaProvider({ apiKey, baseUrl, children, }: QuotaProviderProps): react_jsx_runtime.JSX.Element;
 /**
  * Hook to access the Quota context
  * @throws Error if used outside of QuotaProvider

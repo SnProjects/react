@@ -3,7 +3,11 @@ import { createContext, useContext, useMemo } from "react";
 import { jsx } from "react/jsx-runtime";
 var DEFAULT_BASE_URL = "https://api.usequota.dev";
 var QuotaContext = createContext(null);
-function QuotaProvider({ apiKey, baseUrl, children }) {
+function QuotaProvider({
+  apiKey,
+  baseUrl,
+  children
+}) {
   const value = useMemo(
     () => ({
       apiKey,
@@ -27,7 +31,7 @@ import { useState, useEffect, useCallback, useRef } from "react";
 
 // src/hooks/useQuota.ts
 import { useMemo as useMemo2 } from "react";
-import { Quota } from "@quota/sdk";
+import { Quota } from "@usequota/sdk";
 function useQuota() {
   const { apiKey, baseUrl } = useQuotaContext();
   const quota = useMemo2(() => {

@@ -1,5 +1,5 @@
 /**
- * @quota/react Types
+ * @usequota/react Types
  */
 
 export interface QuotaProviderProps {
@@ -67,7 +67,7 @@ export interface UsageMeterProps {
   /** Custom label */
   label?: string;
   /** Size variant */
-  size?: 'sm' | 'md' | 'lg';
+  size?: "sm" | "md" | "lg";
   /** Custom class name */
   className?: string;
 }
@@ -76,13 +76,13 @@ export interface UsageHistoryProps {
   /** Customer ID */
   customerId: string;
   /** Time period to show */
-  period?: 'current_month' | 'last_30_days' | 'last_7_days';
+  period?: "current_month" | "last_30_days" | "last_7_days";
   /** Feature to filter by */
   feature?: string;
   /** Theme */
-  theme?: 'light' | 'dark' | 'auto';
+  theme?: "light" | "dark" | "auto";
   /** Show as chart or table */
-  view?: 'chart' | 'table';
+  view?: "chart" | "table";
   /** Custom class name */
   className?: string;
 }

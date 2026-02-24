@@ -2,10 +2,10 @@
  * Quota Provider - Context provider for Quota React components
  */
 
-import { createContext, useContext, useMemo } from 'react';
-import type { QuotaProviderProps, QuotaContextValue } from './types';
+import { createContext, useContext, useMemo } from "react";
+import type { QuotaProviderProps, QuotaContextValue } from "./types";
 
-const DEFAULT_BASE_URL = 'https://api.usequota.dev';
+const DEFAULT_BASE_URL = "https://api.usequota.dev";
 
 const QuotaContext = createContext<QuotaContextValue | null>(null);
 
@@ -14,7 +14,7 @@ const QuotaContext = createContext<QuotaContextValue | null>(null);
  *
  * @example
  * ```tsx
- * import { QuotaProvider } from '@quota/react';
+ * import { QuotaProvider } from '@usequota/react';
  *
  * function App() {
  *   return (
@@ -25,17 +25,23 @@ const QuotaContext = createContext<QuotaContextValue | null>(null);
  * }
  * ```
  */
-export function QuotaProvider({ apiKey, baseUrl, children }: QuotaProviderProps) {
+export function QuotaProvider({
+  apiKey,
+  baseUrl,
+  children,
+}: QuotaProviderProps) {
   const value = useMemo<QuotaContextValue>(
     () => ({
       apiKey,
       baseUrl: baseUrl || DEFAULT_BASE_URL,
       isConfigured: !!apiKey,
     }),
-    [apiKey, baseUrl]
+    [apiKey, baseUrl],
   );
 
-  return <QuotaContext.Provider value={value}>{children}</QuotaContext.Provider>;
+  return (
+    <QuotaContext.Provider value={value}>{children}</QuotaContext.Provider>
+  );
 }
 
 /**
@@ -45,7 +51,7 @@ export function QuotaProvider({ apiKey, baseUrl, children }: QuotaProviderProps)
 export function useQuotaContext(): QuotaContextValue {
   const context = useContext(QuotaContext);
   if (!context) {
-    throw new Error('useQuotaContext must be used within a QuotaProvider');
+    throw new Error("useQuotaContext must be used within a QuotaProvider");
   }
   return context;
 }

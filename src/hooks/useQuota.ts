@@ -2,9 +2,9 @@
  * useQuota hook - Access to the Quota SDK within React components
  */
 
-import { useMemo } from 'react';
-import { Quota } from '@quota/sdk';
-import { useQuotaContext } from '../provider';
+import { useMemo } from "react";
+import { Quota } from "@usequota/sdk";
+import { useQuotaContext } from "../provider";
 
 /**
  * Hook to get a configured Quota SDK instance
