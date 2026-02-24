@@ -1,8 +1,8 @@
 import * as react_jsx_runtime from 'react/jsx-runtime';
-import { Quota } from '@usequota/sdk';
+import { Quota } from '@quotadev/sdk';
 
 /**
- * @usequota/react Types
+ * @quotadev/react Types
  */
 interface QuotaProviderProps {
     /** API key for authentication */
@@ -112,7 +112,7 @@ interface UseHistoryResult {
  *
  * @example
  * ```tsx
- * import { QuotaProvider } from '@usequota/react';
+ * import { QuotaProvider } from '@quotadev/react';
  *
  * function App() {
  *   return (

@@ -14,7 +14,7 @@ const QuotaContext = createContext<QuotaContextValue | null>(null);
  *
  * @example
  * ```tsx
- * import { QuotaProvider } from '@usequota/react';
+ * import { QuotaProvider } from '@quotadev/react';
  *
  * function App() {
  *   return (

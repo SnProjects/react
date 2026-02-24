@@ -1,9 +1,9 @@
 /**
- * @usequota/react - Embeddable React components for usage displays
+ * @quotadev/react - Embeddable React components for usage displays
  *
  * @example
  * ```tsx
- * import { QuotaProvider, UsageMeter, UsageHistory } from '@usequota/react';
+ * import { QuotaProvider, UsageMeter, UsageHistory } from '@quotadev/react';
  *
  * function App() {
  *   return (

@@ -1,5 +1,5 @@
 /**
- * @usequota/react Types
+ * @quotadev/react Types
  */
 
 export interface QuotaProviderProps {

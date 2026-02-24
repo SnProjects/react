@@ -1,5 +1,5 @@
 {
-  "name": "@usequota/react",
+  "name": "@quotadev/react",
   "version": "0.1.0",
   "description": "React components for displaying AI usage and billing information",
   "type": "module",
@@ -20,7 +20,7 @@
     "prepublishOnly": "pnpm run build"
   },
   "dependencies": {
-    "@usequota/sdk": "workspace:*"
+    "@quotadev/sdk": "workspace:*"
   },
   "devDependencies": {
     "@types/react": "^19.0.0",

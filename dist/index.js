@@ -31,7 +31,7 @@ import { useState, useEffect, useCallback, useRef } from "react";
 
 // src/hooks/useQuota.ts
 import { useMemo as useMemo2 } from "react";
-import { Quota } from "@usequota/sdk";
+import { Quota } from "@quotadev/sdk";
 function useQuota() {
   const { apiKey, baseUrl } = useQuotaContext();
   const quota = useMemo2(() => {

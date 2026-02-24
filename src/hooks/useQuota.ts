@@ -3,7 +3,7 @@
  */
 
 import { useMemo } from "react";
-import { Quota } from "@usequota/sdk";
+import { Quota } from "@quotadev/sdk";
 import { useQuotaContext } from "../provider";
 
 /**
